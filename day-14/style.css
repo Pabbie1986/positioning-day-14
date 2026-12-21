@@ -1,0 +1,73 @@
+body {
+    height: 3000px;
+}
+
+.box {
+    width: 150px;
+    height: 150px;
+    background-color: lightblue;
+
+    position: relative;
+    top: 20px;
+    left: 30px;
+}
+
+.card {
+    width: 250px;
+    height: 180px;
+    background-color: lightgray;
+    padding: 20px;
+
+    position: relative;
+}
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: orange;
+    padding: 5px 10px;
+}
+
+.nav-bar {
+    position: sticky;
+    top: 0;
+    background-color: black;
+    padding: 15px;
+    z-index: 100;
+}
+
+.nav-bar a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: blue;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.box-one {
+    width: 150px;
+    height: 150px;
+    background-color: blue;
+    position: relative;
+    z-index: 1;
+}
+
+.box-two {
+    width: 150px;
+    height: 150px;
+    background-color: red;
+    position: relative;
+    z-index: 2;
+    top: -50px;
+    left: 50px;
+}
+ 
